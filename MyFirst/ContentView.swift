@@ -1,23 +1,18 @@
-//
-//  ContentView.swift
-//  MyFirst
-//
-//  Created by Parneet Kaur on 2026-05-20.
-//
+
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView{
+            Text("Welcome!")
+            Text("Exercise 1")
+            Text("Exercise 2")
         }
-        .padding()
+        .tabViewStyle(PageTabViewStyle())
+        
+        }
     }
-}
 
 #Preview {
     ContentView()
